@@ -1,4 +1,4 @@
-const version = "1.0.4"
+const version = "1.1.1"
 const downloadWindowsBtn = document.getElementById('downloadWindows');
 const downloadLinuxBtn = document.getElementById('downloadLinux');
 
